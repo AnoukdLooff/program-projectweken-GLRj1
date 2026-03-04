@@ -1,0 +1,158 @@
+.kalnia-title {
+  font-family: "Kalnia", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
+}
+
+.kalnia-text {
+    font-family: "Kalnia", serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+}
+
+
+h1, h2, h3 {
+    margin: 0;
+}
+
+
+body {
+    background-color: #90a08e;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+}
+
+header {
+    background-color: #cfa241;
+    height: 120px;
+    margin: 0;
+    padding: 0;
+    color: #10160f;
+    position: sticky;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+header h1 {
+    font-size: 80px;
+}
+
+header h2 {
+    font-size: xx-large;
+}
+
+header a {
+    color: #10160f;
+}
+
+/* !!! check later !!! */
+footer {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    width: 99%;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.midsection {
+    margin: 0 20px;
+    padding: 20px 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.midsection_kunst {
+    margin: 0 20px;
+    padding: 20px 0;
+}
+
+.mid_box {
+    min-height: 300px;
+    max-height: 680px;
+    margin: 20px;
+    color: #dfd7be;
+    /* background-color: aqua; */
+}
+
+.mid_box a {
+    color: #cfa241;
+}
+
+.home_info {
+    height: 100%;
+    font-size: 28px;
+    padding: 1px 20px;
+    background-color: #708935;
+}
+
+
+/* .video_background {
+    background-color: #324b1b;
+    margin: 0;
+    padding: 0;
+} */
+
+.dropdown-submenu {
+    position: relative;
+}
+  
+.dropdown-submenu .dropdown-menu {
+    top: 0;
+    left: -100%;
+    margin-top: -1px;
+}
+
+button {
+    background-color: #cfa241;
+}
+
+.form_box {
+    background-color: #708935;
+    padding: 20px;
+    height: 100%;
+    display: block;
+}
+
+.form_box h1 {
+    margin: 10px;
+}
+
+form {
+    margin: 15px;
+    font-size: x-large;
+}
+
+form input,
+form button {
+    color: #10160f;
+}
+
+.order_box {
+    background-color: #708935;
+    padding: 20px;
+    height: 100%;
+    display: none;
+}
+
+.tickets {
+    display: flex;
+    overflow: scroll;
+    max-height: 300px;
+}
+
+
+/* 
+background blue: #90a08e
+header yellow: #cfa241
+text white: #dfd7be
+text black: #10160f
+dark green: #324b1b
+green: #708935
+*/
